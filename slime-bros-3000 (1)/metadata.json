@@ -1,0 +1,8 @@
+{
+  "name": "SLIME BROS 3000",
+  "description": "Playable 2D top-down HTML5 Canvas game prototype featuring slime abilities, circular collision physics, and desktop/mobile controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
